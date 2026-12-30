@@ -6,3 +6,6 @@ class Movie:
 
     def __str__(self):
         return f"{self._title} ({self._genre}) - {self._rating}"
+
+    def is_popular(self):
+        return self._rating > 7.5
